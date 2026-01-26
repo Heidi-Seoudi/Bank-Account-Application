@@ -1,4 +1,4 @@
-# Enhanced Bank Account Application
+# Bank Account Application
 
 A console-based Java application that simulates basic banking operations
 such as creating accounts from a file, depositing, withdrawing,
@@ -118,3 +118,4 @@ java enhancedBankAccountApp.controller.BankAccountApp
 
 -   Java
 -   Standard Java Libraries
+
